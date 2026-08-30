@@ -67,11 +67,7 @@ img {
   color: #2f4d43;
 }
 
-.hero {
-  padding: 72px 0 48px;
-}
-
-.hero-grid {
+.index-grid {
   display: grid;
   grid-template-columns: 1.4fr 0.9fr;
   gap: 2.5rem;
@@ -92,14 +88,6 @@ h1 {
   color: #536a62;
   max-width: 58ch;
   margin-bottom: 1.5rem;
-}
-
-.btn {
-  display: inline-block;
-  padding: 0.9rem 1.3rem;
-  border-radius: 999px;
-  border: 1px solid transparent;
-  font-weight: 700;
 }
 
 .photo-card {
@@ -193,10 +181,6 @@ h1 {
   display: block;
 }
 
-.page-title {
-  font-size: clamp(2.2rem, 4vw, 3.3rem);
-}
-
 .external-links-box {
   display: flex;
   flex-direction: column;
@@ -242,7 +226,7 @@ h1 {
 }
 
 @media (max-width: 760px) {
-  .hero-grid,
+  .index-grid,
   .two-col,
   .topic-box {
     grid-template-columns: 1fr;
