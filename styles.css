@@ -1,0 +1,261 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #eef3ef 0%, #e3ece4 100%);
+  color: #2d3a34;
+  line-height: 1.6;
+}
+
+a {
+  color: #4e7a66;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1100px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.site-header {
+  background: rgba(248, 250, 247, 0.82);
+  border-bottom: 1px solid #cfe0d3;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 72px;
+}
+
+.brand {
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #536a62;
+  font-weight: 600;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #2f4d43;
+}
+
+.hero {
+  padding: 72px 0 48px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+h1, h2, h3 {
+  margin: 0 0 0.8rem;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 5vw, 4.2rem);
+}
+
+.lead {
+  font-size: 1.08rem;
+  color: #536a62;
+  max-width: 58ch;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.9rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-weight: 700;
+}
+
+.photo-card {
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  box-shadow: none;
+  width: min(100%, 340px);
+  margin: 0 auto;
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 18px 35px rgba(29, 41, 51, 0.08);
+  border: 4px solid rgba(255,255,255,0.7);
+}
+
+.section {
+  padding: 16px 0 36px;
+}
+
+.wrapper {
+  background: rgba(255, 255, 255, 0.42);
+  border: 1px solid #d5e2d8;
+  border-radius: 28px;
+  padding: clamp(1.2rem, 2vw, 2rem);
+  box-shadow: 0 18px 35px rgba(68, 90, 80, 0.08);
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.info-card {
+  background: rgba(248, 250, 247, 0.7);
+  border: 1px solid #d5e2d8;
+  border-radius: 20px;
+  padding: 1.2rem 1.1rem;
+}
+
+.info-card h3 {
+  font-size: 1.3rem;
+}
+
+.info-card ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: #536a62;
+}
+
+.topic-box {
+  display: grid;
+  grid-template-columns: 1.6fr 0.4fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.topic-card {
+  background: linear-gradient(135deg, rgba(110, 157, 136, 0.14), rgba(255,255,255,0.62));
+  border: 1px solid rgba(110, 157, 136, 0.2);
+  border-radius: 22px;
+  padding: 1.4rem;
+  width: min(100%, 180px);
+  justify-self: end;
+}
+
+.topic-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 78px;
+  height: 78px;
+  border-radius: 20px;
+  background: #dfece3;
+  color: #3e5f52;
+  font-size: 2rem;
+  margin: 0 auto 1rem auto;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.topic-icon {
+  width: 38px;
+  height: 38px;
+  display: block;
+}
+
+.page-title {
+  font-size: clamp(2.2rem, 4vw, 3.3rem);
+}
+
+.external-links-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.8rem;
+}
+
+.external-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-width: 140px;
+  height: 42px;
+  padding-top: 0;
+  padding-right: 1rem;
+  padding-bottom: 0;
+  padding-left: 1rem;
+  border-radius: 999px;
+  border: 1px solid #d5e2d8;
+  background: rgba(255,255,255,0.52);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.social-link:hover {
+  transform: translateY(-1px);
+  border-color: #5d8d7a;
+}
+
+.github-icon,
+.social-icon {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+@media (max-width: 760px) {
+  .hero-grid,
+  .two-col,
+  .topic-box {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    justify-content: center;
+    padding: 1rem 0;
+    gap: 0.7rem;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+}
